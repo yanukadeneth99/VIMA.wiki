@@ -74,11 +74,11 @@ From the Insurance corporation's perspective: Training will need to be done in o
 
 Below is a simple Plan for Development:
 
-| Description            | Start Month | End Month  | Total Months    |
-| ---------------------- | ----------- | ---------- | --------------- |
-| Firebase Setup         | October     | November   | 1               |
-| Frontend Development   | November    | June       | 7               |
-| Testing                | December    | June       | 6               |
+| Description            | Start Month | End Month   | Total Months  |
+| ---------------------- | ----------- | ----------- | ------------- |
+| Firebase Setup         | October     | November    | 1             |
+| Frontend Development   | November    | June (2024) | 7             |
+| Testing                | December    | June (2024) | 6             |
 
 Even though the plans are laid out flat, this development will use a DevOps-based methodology and contain testing included in the development process.
 
