@@ -1,6 +1,10 @@
 # Technical Feasibility
 
+## Front-end
+
 This application uses React Native (Expo) and a few other libraries (React Navigation, React Native Reanimated, TailwindCSS) for the front end. The features this application provides will make the frontend application a Rich client. This might make pushing logical change updates difficult (since everyone won't be on the same update). However, the application is expected to be minimal. The front-end application will not be released until all the necessary functionalities are available. Certain Design aspects will be discussed later in this document.
+
+## Back-end
 
 The back-end infrastructure is what needs to be scaled up depending on the traffic. If the traffic is unpredictable, using Serverless functions is recommended for efficiency. However, currently, the proposed service is Firebase for Backend-as-a-service, so that focus can be made on the front-end application since it's a Rich client and certain logic is necessary.
 
@@ -36,6 +40,8 @@ There are more than 20 major Insurance Corporations in Sri Lanka. The subscripti
 | 3   | 200,000              | 5000 - 10,000 |
 | 4   | 500,000              | > 10,000      |
 
+## Calculation
+
 The user count by the end of the 3 months is expected to be 100,000 and the total spend cost will be 1,390,000 LKR. 
 
 If we are taking the worst-case scenario, it will be 100,000 divided across all 20 Insurance - which will be 5,000 each and the cost per month of 100,000 LKR.
@@ -63,6 +69,8 @@ This application will follow the [PDPA Act](https://www.parliament.lk/uploads/ac
 <ENTER OF>
 
 # Scheduling feasibility
+
+<EDIT>
 
 Below is a simple Plan for Development:
 
