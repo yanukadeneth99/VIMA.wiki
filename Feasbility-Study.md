@@ -1,6 +1,4 @@
-# Feasibility Report
-
-## Technical Feasibility
+# Technical Feasibility
 
 This application uses React Native (Expo) and a few other libraries (React Navigation, React Native Reanimated, TailwindCSS) for the front end. The features this application provides will make the frontend application a Rich client. This might make pushing logical change updates difficult (since everyone won't be on the same update). However, the application is expected to be minimal. The front-end application will not be released until all the necessary functionalities are available. Certain Design aspects will be discussed later in this document.
 
@@ -8,7 +6,7 @@ The back-end infrastructure is what needs to be scaled up depending on the traff
 
 This application is made for the purpose of a mockup, using Backend-as-a-service (Firebase) permanently is recommended since it will cover all the necessary functionality.
 
-## Economic feasibility
+# Economic feasibility
 
 The Application's ROI will depend on how much the application will influence the market - getting the application into users. With these statistics, this application will contain a subscription model for Insurance corporations to handle claims from their end. The subscription models will help the application grow financially while covering infrastructure and development costs. 
 
@@ -16,7 +14,7 @@ The users can download and use the application for free. Therefore, by 3 months 
 
 From the technical feasibility study, it is clear that the front-end application will need time before it hits the market. This in addition to the 3-month grace period will make the ROI significantly delayed.
 
-### Costs
+## Costs
  
 | Activity       | Costs (LKR) | Duration (Months) | Total (LKR)  | Description                                                     |
 | -------------- | ----------- | ----------------- | ------------ | --------------------------------------------------------------- |
@@ -27,7 +25,7 @@ This will make a total of **1,390,000 LKR** for 7 months. The Infrastructure cos
 
 _Please note that these prices are not real as this project is a mockup._
 
-### Subscription Model
+## Subscription Model
 
 There are more than 20 major Insurance Corporations in Sri Lanka. The subscription model will be as follows:
 
@@ -54,15 +52,17 @@ The next month will be - 2,000,000 - (120,000 + 160,000) = 1,720,000 LKR
 
 _These numbers are arbitrary since this is a mockup application._
 
-## Legal feasibility
+# Legal feasibility
 
 Data collected from the application will contain personal information (Email address, Vehicle information, user location, photos of personal property). 
 
 This application will follow the [PDPA Act](https://www.parliament.lk/uploads/acts/gbills/english/6242.pdf) for Data Protection.
 
-## Operational feasibility
+# Operational feasibility
 
-## Scheduling feasibility
+<ENTER OF>
+
+# Scheduling feasibility
 
 Below is a simple Plan for Development:
 
