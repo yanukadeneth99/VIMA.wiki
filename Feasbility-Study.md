@@ -66,20 +66,21 @@ This application will follow the [PDPA Act](https://www.parliament.lk/uploads/ac
 
 # Operational feasibility
 
-<ENTER OF>
+From the developer's endpoint, proper monitoring tools will need to be implemented in order to manage infrastructure. Since this application uses Firebase, it provides us with analytical data and easier options to expand if necessary. On the other side, if serverless functions were to be used, it would be even easier as they auto-scale.
+
+From the Insurance corporation's perspective: Training will need to be done in order to get the employees up to speed on how to use the application from their end. Employees using this application will need to track claims and contact users while updating the status of the claim accordingly. 
 
 # Scheduling feasibility
 
-<EDIT>
-
 Below is a simple Plan for Development:
 
-| ID  | Cost per month (LKR) | User Base     |
-| --- | -------------------- | ------------- |
-| 1   | 50,000               | 0 - 1000      |
-| 2   | 100,000              | 1000 - 5000   |
-| 3   | 200,000              | 5000 - 10,000 |
-| 4   | 500,000              | > 10,000      |
+| Description            | Start Month | End Month  | Total Months    |
+| ---------------------- | ----------- | ---------- | --------------- |
+| Firebase Setup         | October     | November   | 1               |
+| Frontend Development   | November    | June       | 7               |
+| Testing                | December    | June       | 6               |
+
+Even though the plans are laid out flat, this development will use a DevOps-based methodology and contain testing included in the development process.
 
 ***
 
