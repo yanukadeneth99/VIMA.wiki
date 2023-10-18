@@ -72,3 +72,11 @@ Below is a simple Plan for Development:
 | 2   | 100,000              | 1000 - 5000   |
 | 3   | 200,000              | 5000 - 10,000 |
 | 4   | 500,000              | > 10,000      |
+
+***
+
+### Key Terms
+
+- Mockup - A personal project app, created by a developer for the sole purpose of showcasing their skills/talents.
+- VIMA - The application name, Vehicle Insurance Mobile Application.
+- ROI - Return on Investments.
