@@ -2,4 +2,5 @@
 
 Check out the following links to know more:
 
-* [What this application is about](https://github.com/yanukadeneth99/VIMA/wiki/Architecture#introduction)
+* [What this application is about](https://github.com/yanukadeneth99/VIMA/wiki/Introduction)
+* [Feasibility Study](https://github.com/yanukadeneth99/VIMA/wiki/Feasbility-Study)
