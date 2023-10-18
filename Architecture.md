@@ -76,9 +76,28 @@ The next month will be - 2,000,000 - (120,000 + 160,000) = 1,720,000 LKR
 
 > Note: Salaries and infrastructure costs will increase over time, and so will the ROI. 
 
+> Note: These finances were made excluding unexpected costs (ex: More infrastructure, high salary expectation, hiring costs, etc)
+
+_These numbers are arbitrary since this is a mockup application._
+
 ## Legal feasibility
 
-Data collected from the application will contain personal information (Email address, Vehicle information, user location, photos of personal property). This application will follow the [PDPA Act](https://www.parliament.lk/uploads/acts/gbills/english/6242.pdf) for Data Protection. Apart from the 
+Data collected from the application will contain personal information (Email address, Vehicle information, user location, photos of personal property). 
+
+This application will follow the [PDPA Act](https://www.parliament.lk/uploads/acts/gbills/english/6242.pdf) for Data Protection.
+
+## Operational feasibility
+
+## Scheduling feasibility
+
+Below is a simple Plan for Development:
+
+| ID  | Cost per month (LKR) | User Base     |
+| --- | -------------------- | ------------- |
+| 1   | 50,000               | 0 - 1000      |
+| 2   | 100,000              | 1000 - 5000   |
+| 3   | 200,000              | 5000 - 10,000 |
+| 4   | 500,000              | > 10,000      |
 
 
 
