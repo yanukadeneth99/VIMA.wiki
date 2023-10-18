@@ -88,3 +88,9 @@ Below is a simple Plan for Development:
 - Mockup - A personal project app, created by a developer for the sole purpose of showcasing their skills/talents.
 - VIMA - The application name, Vehicle Insurance Mobile Application.
 - ROI - Return on Investments.
+
+***
+
+### Resources
+
+- [Technical Feasibility Study in Software Engineering: Things to Consider Before Development Starts](https://www.altexsoft.com/blog/technical-feasibility/)
