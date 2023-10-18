@@ -31,3 +31,11 @@ VIMA will contain offline capabilities to complete the process of a claim and ho
 # Personalization
 
 # Flow Maps
+
+***
+
+### Key Terms
+
+- Mockup - A personal project app, created by a developer for the sole purpose of showcasing their skills/talents.
+- VIMA - The application name, Vehicle Insurance Mobile Application.
+- ROI - Return on Investments.
