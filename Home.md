@@ -1,5 +1,3 @@
-# Welcome!
-
 This wiki contains a guide on how to use the application and the architecture behind the application.
 
 You can view the current worked item from [Progress Board](https://github.com/users/yanukadeneth99/projects/2).
