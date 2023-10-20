@@ -28,9 +28,26 @@ VIMA will contain offline capabilities to complete the process of a claim and ho
 
 # Analytics
 
+Analytics being a crucial part of Monitoring and Evaluating the application will be install as early as possible. The following Firebase tools will be used in the application:
+
+- Crashlytics
+- Performance
+- Realtime Analytics
+
 # Personalization
 
-# Flow Maps
+## Localization
+
+VIMA will support the following languages:
+
+- English
+- Sinhala/Sinhalese
+
+Since VIMA is a mockup application, there is no necessity for other localizations.
+
+## Context Awareness
+
+VIMA being simple and small, there won't be any Context awareness or an adaptive module.
 
 ***
 
