@@ -1,6 +1,6 @@
 # Design Patterns
 
-## Main Home Na
+Mainly focused on getting the application as simple as possible and being able to do a claim as quickly as possible. Since this application is a mockup, this section was not the primary focus.
 
 # Navigation / UI
 
