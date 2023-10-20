@@ -12,6 +12,6 @@ Check the [Progress Board](https://github.com/users/yanukadeneth99/projects/2) o
 
 This section contains the links to pages related the Architecture of the application. VIMA was made in a purpose of a Mockup. Therefore software documentations are not fully accurate.
 
--
+You can check out the Architecture in the right side of this Wiki.
 
 > VIMA is under development
