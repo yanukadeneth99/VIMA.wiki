@@ -45,7 +45,7 @@ VIMA will support the following languages:
 
 Since VIMA is a mockup application, there is no necessity for other localizations.
 
-## Context Awareness
+## Context Awareness / Adaptive App
 
 VIMA being simple and small, there won't be any Context awareness or an adaptive module.
 
