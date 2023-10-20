@@ -14,4 +14,4 @@ This section contains the links to pages related the Architecture of the applica
 
 -
 
-_VIMA is under development_
+> VIMA is under development
