@@ -1,3 +1,3 @@
-# Contributing
+# Note
 
-Please create an issue if you wish to edit or contribute anything into this Wiki.
+This is a note that VIMA was made as a mock-up application. This application will not have a production-ready version.
