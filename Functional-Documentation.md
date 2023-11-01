@@ -10,22 +10,6 @@ This mobile application is labeled as a Rich client since most of the business l
 
 This will make updating logic a bit of a hassle since there is no way to guarantee all the users will have the latest version of the app. The complete application will be made before launching into Production to mitigate this issue.
 
-# Offline Capabilities
-
-Internet connection is expected to not be available always. Due to certain conditions, the user might:
-
-- Not have a sufficient quota
-- Not be in an area of proper connectivity - resulting in a fluctuation
-- Not have an internet connection turned on while using the application
-
-This application is meant to be used by users who have come across an accident. In such cases, personal health becomes paramount and the user cannot be expected to follow app procedures perfectly.
-
-VIMA will contain offline capabilities to complete the process of a claim and hold on locally until the device's internet connection becomes active. Furthermore, the user will be reminded in a few minutes that the claim has not been submitted due to network issues and to enable an Internet connection or try again.
-
-
-![Flowchart for Offline Capabilities](https://github.com/yanukadeneth99/VIMA/assets/61384503/7a1f7b63-3591-4c7a-9100-39492e81e37f)
-
-
 # Analytics
 
 Analytics being a crucial part of Monitoring and Evaluating the application will be install as early as possible. The following Firebase tools will be used in the application:
