@@ -1,9 +1,7 @@
 # Guide
 
-This Wiki contains a guide about the application from What the application is, how it can be used, the features, and more.
+This Wiki contains a guide about the application. 
 
-
-Check the [Progress Board](https://github.com/users/yanukadeneth99/projects/2) on the current activities.
 
 ***
 
