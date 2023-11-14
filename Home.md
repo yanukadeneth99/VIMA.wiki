@@ -10,7 +10,7 @@ You can view a Demo of this application below:
 
 ## Download App
 
-Android APK is available to be downloaded [here](https://github.com/yanukadeneth99/VIMA).
+Android APK is available to be downloaded [here](https://github.com/yanukadeneth99/VIMA/releases/tag/v1.0).
 
 ***
 
