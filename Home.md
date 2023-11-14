@@ -6,7 +6,7 @@ This Wiki contains a guide about the application.
 
 You can view a Demo of this application below:
 
-[![VIMADemoVideo](https://youtu.be/TzCEN0FVQfs)](https://youtu.be/TzCEN0FVQfs)
+[![VIMADemoVideo](https://img.youtube.com/vi/TzCEN0FVQfs/hqdefault.jpg)](https://youtu.be/TzCEN0FVQfs)
 
 ## Download App
 
