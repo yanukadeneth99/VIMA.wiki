@@ -2,6 +2,15 @@
 
 This Wiki contains a guide about the application. 
 
+## Demo
+
+You can view a Demo of this application below:
+
+[![VIMADemoVideo](https://youtu.be/TzCEN0FVQfs)](https://youtu.be/TzCEN0FVQfs)
+
+## Download App
+
+Android APK is available to be downloaded [here](https://github.com/yanukadeneth99/VIMA).
 
 ***
 
